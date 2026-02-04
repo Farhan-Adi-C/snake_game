@@ -1,0 +1,68 @@
+#container {
+    display: flex;
+    justify-content: center;
+}
+
+.side {
+    background-color: rgb(63, 63, 63);
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    border-right: 20px solid gray;
+    border-top: 20px solid gray;
+    border-bottom: 20px solid gray;
+}
+
+.start {
+    width: 875px ;
+    height: 875px ;
+    background-color: black;
+    border: 20px solid gray;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+     
+}
+
+.start h1 {
+    font-size: 40px;
+    margin-top: 300px;
+}
+
+.start button {
+    width: 120px;
+    height: 30px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 50px;
+}
+
+#level {
+    width: 300px;
+    height: 30px;
+}
+
+.game-over {
+    width: 875px ;
+    height: 875px ;
+    background-color: black;
+    border: 20px solid gray;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+     
+}
+
+.game-over h1 {
+    font-size: 40px;
+    margin-top: 300px;
+}
+
+.game-over button {
+    width: 150px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 20px;
+}
